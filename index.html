@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workbench Notebook Bridge</title>
+<meta name="description" content="A personal tool that sends items from a Zotero library into Gemini Notebook as sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <section class="neatline"><div class="inner">
+    <span class="label">Scholar's Workbench · Personal tool</span>
+    <h1>Workbench Notebook Bridge</h1>
+    <p class="sub">Sends sources from a Zotero library into Gemini Notebook.</p>
+    <hr class="short-rule">
+    <div class="credit"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><polygon points="11,2 20,18 2,18" fill="none" stroke="#1b2731" stroke-width="1.8"/><circle cx="11" cy="12.7" r="2.2" fill="#086a76"/></svg><span class="label">Compiled by Alfred Wallace</span></div>
+    <nav class="scalebar" aria-label="Sections">
+      <span class="here">I · Overview</span><a href="#access">II · Google access</a><a href="privacy.html">III · Privacy</a>
+    </nav>
+  </div></section>
+
+  <h2><span class="num">I</span>What it does</h2>
+  <p>I keep my research reading in Zotero and study it in Gemini Notebook. This bridge moves the two together. It runs on my own computer, as a small program used by Claude and by a Zotero plugin I wrote.</p>
+  <ul class="open">
+    <li>It lists my notebooks and creates new ones.</li>
+    <li>It uploads the PDF, EPUB or similar file of each Zotero item I choose as a notebook source.</li>
+    <li>For an item with no file, it can upload a short Markdown source with the citation and abstract instead.</li>
+  </ul>
+  <p>It is a personal tool. It is not offered as a service, and it has one user: me.</p>
+
+  <h2 id="access"><span class="num">II</span>Google access</h2>
+  <p>The bridge signs in to my own Google Account through Google's standard OAuth flow, and asks for two permissions.</p>
+  <div class="legend">
+    <span class="label">Key to permissions</span>
+    <table>
+      <tr><td>Gemini Notebook</td><td><code>auth/notebook</code>: list and create notebooks, and add sources to them.</td></tr>
+      <tr><td>Google Cloud</td><td><code>auth/cloud-platform</code>: identify the Cloud project the Gemini Notebook API is billed and rate-limited against.</td></tr>
+    </table>
+  </div>
+  <p>It never reads or changes anything else in the account. It cannot delete notebooks or sources, because the API does not offer that.</p>
+
+  <h2><span class="num">III</span>Privacy</h2>
+  <p>Nothing passes through a server of mine; files go straight from my computer to my Google Account. The details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Alfred Wallace · <a href="https://github.com/alfredhw">github.com/alfredhw</a></p>
+
+  <footer>
+    <div class="credit"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><polygon points="11,2 20,18 2,18" fill="none" stroke="#1b2731" stroke-width="1.8"/><circle cx="11" cy="12.7" r="2.2" fill="#086a76"/></svg><span class="label">Alfred Wallace</span></div>
+    <span class="label">Updated 6 Dec 2026</span>
+  </footer>
+</main>
+</body>
+</html>

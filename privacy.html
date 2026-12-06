@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Workbench Notebook Bridge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <section class="neatline"><div class="inner">
+    <span class="label">Workbench Notebook Bridge</span>
+    <h1>Privacy policy</h1>
+    <p class="sub">Effective 6 December 2026.</p>
+    <hr class="short-rule">
+    <div class="credit"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><polygon points="11,2 20,18 2,18" fill="none" stroke="#1b2731" stroke-width="1.8"/><circle cx="11" cy="12.7" r="2.2" fill="#086a76"/></svg><span class="label">Compiled by Alfred Wallace</span></div>
+    <nav class="scalebar" aria-label="Sections">
+      <a href="index.html">I · Overview</a><a href="index.html#access">II · Google access</a><span class="here">III · Privacy</span>
+    </nav>
+  </div></section>
+
+  <h2><span class="num">1</span>Who this covers</h2>
+  <p>Workbench Notebook Bridge ("the bridge") is a personal tool that I, Alfred Wallace, wrote for my own use. It runs only on my computer and is used only with my own Google Account. This policy explains what it does with Google user data, as Google requires for apps that request its APIs.</p>
+
+  <h2><span class="num">2</span>Data the bridge accesses</h2>
+  <ul class="open">
+    <li><strong>Google Account data.</strong> Through the Gemini Notebook API, the bridge lists my notebooks, creates notebooks, and adds sources to them. It does not read the content of my notebooks, and it does not access Gmail, Drive, Calendar, contacts or any other Google service.</li>
+    <li><strong>Local files.</strong> It reads my Zotero library on my computer to find the files and citation details I choose to send.</li>
+    <li><strong>Sign-in tokens.</strong> Google's OAuth tokens are stored on my computer by Google's own <code>gcloud</code> tool, in its standard credentials file.</li>
+  </ul>
+
+  <h2><span class="num">3</span>How the data is used</h2>
+  <p>The data is used only to do what I ask: put my chosen sources into my own notebooks. Files go directly from my computer to Google's API over an encrypted connection. The bridge has no server, no analytics, no advertising and no logs kept anywhere except my own computer.</p>
+
+  <h2><span class="num">4</span>Sharing</h2>
+  <p>The bridge does not sell, share or transfer Google user data to anyone. It is not used to train AI or machine-learning models. The bridge's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2><span class="num">5</span>Retention and deletion</h2>
+  <p>The bridge keeps no copy of Google user data. Temporary files it makes for citation sources are deleted after each upload. To remove the bridge's access, revoke it at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> or run <code>gcloud auth application-default revoke</code>. Notebooks and sources it created stay in Gemini Notebook until deleted there.</p>
+
+  <h2><span class="num">6</span>Changes and contact</h2>
+  <p>If this policy changes, the new version will appear on this page with a new effective date. Questions: Alfred Wallace, <a href="https://github.com/alfredhw">github.com/alfredhw</a>.</p>
+
+  <footer>
+    <div class="credit"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><polygon points="11,2 20,18 2,18" fill="none" stroke="#1b2731" stroke-width="1.8"/><circle cx="11" cy="12.7" r="2.2" fill="#086a76"/></svg><span class="label">Alfred Wallace</span></div>
+    <span class="label">Updated 6 Dec 2026</span>
+  </footer>
+</main>
+</body>
+</html>

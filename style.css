@@ -1,0 +1,33 @@
+/* Survey Plate (light "Plate" theme), hand-built page subset */
+:root{--paper:#f2f3ef;--raised:#fafbf8;--sunk:#e4e7e1;--ink:#1b2731;--muted:#4a5863;--slate:#2c4a62;--green:#3e6247;--signal:#086a76;--hairline:#c3c9c4;--rule:#7d8a8c}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{margin:0;font:17px/1.6 "Libre Caslon Text",Georgia,serif}
+a{color:var(--slate);text-underline-offset:2px}
+a:hover{color:var(--signal)}
+.label{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:var(--muted)}
+.page{max-width:760px;margin:0 auto;padding:40px 24px 32px}
+.neatline{border:3px solid var(--ink);padding:5px}
+.neatline>.inner{border:1.5px solid var(--rule);padding:36px 40px}
+h1{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:44px;line-height:1.1;margin:.3em 0 .25em}
+.sub{font-style:italic;color:var(--muted);margin:0 0 18px;font-size:19px}
+.short-rule{width:64px;border:0;border-top:1.5px solid var(--ink);margin:18px 0 14px}
+.credit{display:flex;align-items:center;gap:10px}
+h2{font-size:17px;font-weight:700;margin:2.2em 0 .4em}
+h2 .num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;letter-spacing:.12em;color:var(--muted);margin-right:10px}
+p,li{max-width:65ch}
+ul.open{list-style:none;padding:0}
+ul.open li{position:relative;padding-left:24px;margin:.35em 0}
+ul.open li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border:1.5px solid var(--ink)}
+.legend{background:var(--raised);border:1.5px solid var(--rule);padding:16px 20px;margin:28px 0}
+.legend .label{display:block;margin-bottom:8px;color:var(--ink)}
+.legend table{border-collapse:collapse;width:100%;font-size:15px}
+.legend td{padding:6px 8px;border-top:1px solid var(--hairline);vertical-align:top}
+.legend td:first-child{white-space:nowrap;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:14px;width:34%}
+.scalebar{display:flex;margin:22px 0 0;border:1.5px solid var(--ink)}
+.scalebar a,.scalebar span{flex:1;text-align:center;padding:5px 0;text-decoration:none;color:var(--ink);font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+.scalebar :nth-child(odd){background:var(--ink);color:var(--paper)}
+.scalebar :nth-child(even){background:var(--sunk)}
+.scalebar .here{background:var(--signal)!important;color:#fff!important}
+code{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--sunk);padding:1px 5px}
+footer{display:flex;justify-content:space-between;align-items:center;margin-top:48px;padding-top:14px;border-top:1px solid var(--hairline)}
